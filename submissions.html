@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Submissions | Makonde Private Surgery</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self' https://unpkg.com https://jsonplaceholder.typicode.com https://{s}.tile.openstreetmap.org;
+                   style-src 'self' 'unsafe-inline' https://unpkg.com;
+                   img-src 'self' data:;
+                   script-src 'self' https://unpkg.com;
+                   connect-src https://jsonplaceholder.typicode.com;
+                   object-src 'none';">
+</head>
+
+<body>
+<header>
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about us.html">About</a>
+        <a href="Services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="enquiry.html">Enquiry</a>
+    </div>
+</header>
+
+<main class="form-wrapper">
+    <h1>Stored Form Submissions (Demo Admin View)</h1>
+    <p>This page displays stored submission data saved in localStorage. In production this would be protected and stored securely on a server.</p>
+
+    <table class="submissions-table">
+        <thead>
+        <tr>
+            <th>Form Type</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Message (80 char preview)</th>
+            <th>Timestamp</th>
+        </tr>
+        </thead>
+        <tbody id="submissionsTableBody"></tbody>
+    </table>
+</main>
+
+<footer>
+    <p>&copy; 2025 Makonde Private Surgery. Admin demo page.</p>
+</footer>
+</body>
+</html>

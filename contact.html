@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Makonde Private Surgery</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<header>
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about us.html">About</a>
+        <a href="Services.html">Services</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="enquiry.html">Enquiry</a>
+    </div>
+</header>
+
+<main class="form-wrapper">
+    <h1>Contact Makonde Private Surgery</h1>
+    <p>Send us a message using the form below.</p>
+
+    <form id="contactForm" novalidate>
+        <label for="contactName">Full Name:</label>
+        <input type="text" id="contactName" name="name" required>
+
+        <label for="contactEmail">Email:</label>
+        <input type="email" id="contactEmail" name="email" required>
+
+        <label for="contactPhone">Phone Number:</label>
+        <input type="tel" id="contactPhone" name="phone">
+
+        <label for="contactSubject">Subject:</label>
+        <input type="text" id="contactSubject" name="subject" required>
+
+        <label for="contactMessage">Message:</label>
+        <textarea id="contactMessage" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <div id="contactResult" class="message"></div>
+
+    <h2>Find Us</h2>
+    <div id="clinicMap"></div>
+</main>
+
+<footer>
+    <p>&copy; 2025 Makonde Private Surgery. All Rights Reserved.</p>
+</footer>
+</body>
+</html>

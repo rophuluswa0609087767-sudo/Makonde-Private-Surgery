@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiry | Makonde Private Surgery</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<header>
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about us.html">About</a>
+        <a href="Services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="enquiry.html" class="active">Enquiry</a>
+    </div>
+</header>
+
+<main class="form-wrapper">
+    <h1>Enquiry Form</h1>
+    <p>Please complete the form below. Our team will respond as soon as possible.</p>
+
+    <form id="enquiryForm" novalidate>
+        <label for="enquiryName">Full Name:</label>
+        <input type="text" id="enquiryName" name="name" required>
+
+        <label for="enquiryEmail">Email Address:</label>
+        <input type="email" id="enquiryEmail" name="email" required>
+
+        <label for="enquiryPhone">Phone Number:</label>
+        <input type="tel" id="enquiryPhone" name="phone" placeholder="+27 00 000 0000">
+
+        <label for="enquiryType">Type of Enquiry:</label>
+        <select id="enquiryType" name="enquiryType" required>
+            <option value="">-- Select --</option>
+            <option value="appointment">Appointment</option>
+            <option value="service">Service Information</option>
+            <option value="volunteer">Volunteer</option>
+            <option value="sponsor">Sponsor</option>
+            <option value="other">Other</option>
+        </select>
+
+        <label for="enquiryMessage">Message:</label>
+        <textarea id="enquiryMessage" name="message" rows="5" required></textarea>
+
+        <button type="submit">Submit Enquiry</button>
+    </form>
+
+    <div id="enquiryResult" class="message" aria-live="polite"></div>
+</main>
+
+<footer>
+    <p>&copy; 2025 Makonde Private Surgery. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
